@@ -1,3 +1,2 @@
 So as we load into the site, we initially welcomed with a picture of a home page and it shows the other different navigation points on the site that are available.
-
-![](src/images/homePage.png)
+![](https://github.com/stephenwelch1927/Data_Represenation_Project/blob/master/src/images/homePage.png)
