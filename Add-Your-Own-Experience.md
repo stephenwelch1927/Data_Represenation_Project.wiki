@@ -1,1 +1,2 @@
-![](![](https://github.com/stephenwelch1927/Data_Represenation_Project/blob/master/src/images/updateFunction.png))
+When you click into the add experience tab, you will prompted with a for that allows you to input your holiday destination, the duration of your trip and then a text area to give a full description of your experience. Once you hit the add button, your holiday experience will now be visible to everyone via the experiences told be you tab.
+![](https://github.com/stephenwelch1927/Data_Represenation_Project/blob/master/src/images/addExperience.png)
